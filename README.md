@@ -4,7 +4,7 @@
 
 Balıkesir Üniversitesi · Bilgisayar Mühendisliği Bölümü
 
-Hazırlayan: _Ad Soyad — Öğrenci No_
+Hazırlayan: Aziz Berat Taştan — 202313709564
 
 ## Veri kümesi
 
