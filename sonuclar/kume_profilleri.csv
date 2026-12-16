@@ -1,0 +1,5 @@
+kume,adet,oran_%,lead_time,stays_in_weekend_nights,stays_in_week_nights,adults,children,total_of_special_requests,tatil_oteli_%,tek_yetiskin_%,tekrar_gelen_%,en_sik_segment,kurumsal_segment_%,yaz_ayi_%,iptal_orani,ortalama_adr
+0,1793,9.0,80.93,1.04,2.63,1.94,1.51,0.88,40.0,4.3,0.6,Online TA,0.6,49.6,0.364,159.95
+1,3329,16.6,38.02,0.58,1.7,1.0,0.01,0.38,34.0,100.0,12.9,Online TA,21.7,17.7,0.18,82.894
+2,10622,53.1,58.36,0.73,2.02,2.09,0.0,0.76,30.7,0.0,1.5,Online TA,1.5,30.6,0.266,109.298
+3,4256,21.3,169.09,2.08,4.99,2.0,0.03,0.72,60.1,6.4,1.0,Online TA,0.7,47.1,0.353,104.994
