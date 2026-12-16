@@ -61,5 +61,5 @@ Defter yukarıdan aşağıya tek seferde çalışır (yaklaşık 3–10 dakika) 
   yalnız son değerlendirmede kullanılır.
 - Sonucu sızdıran sütunlar (`reservation_status`, `reservation_status_date`, `assigned_room_type`,
   `booking_changes`, `required_car_parking_spaces`) özelliklerden çıkarılmıştır; tekrar eden satırlar bölmeden önce silinmiştir.
-- Sonuçlar şu sürümlerle üretilmiştir: Python 3.12, scikit-learn 1.10.0, pandas 3.1.2, numpy 2.5.5, matplotlib 3.11.2.
-  Farklı sürümlerde sayılar küçük ölçüde değişebilir.
+- Sonuçlar Google Colab'in Aralık 2026'daki sürümleriyle üretilmiştir: Python 3.12, scikit-learn 1.6.1, pandas 2.2.3,
+  numpy 2.4.6, matplotlib 3.10.0. Farklı scikit-learn sürümlerinde Random Forest sayıları üçüncü ondalıkta değişebilir.

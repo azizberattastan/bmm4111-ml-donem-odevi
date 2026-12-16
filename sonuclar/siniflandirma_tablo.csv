@@ -1,5 +1,5 @@
 Model,CV F1,Eğitim F1,Test F1
 Baseline (en sık sınıf),0.0,0.0,0.0
 Lojistik Regresyon,0.5082,0.5116,0.5173
-Random Forest,0.6474,0.7783,0.6553
+Random Forest,0.6473,0.7878,0.6509
 ANN (MLP),0.5938,0.6326,0.6003
